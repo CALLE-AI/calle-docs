@@ -472,6 +472,8 @@ test("limits changelog headings to releases with optional feature themes", async
   const article = page.locator('[data-pagefind-body="true"]');
   const dates = await article.getByRole("heading", { level: 2 }).allTextContents();
   expect(dates.map((date) => date.trim())).toEqual([
+    "2026-12-11 — Personal Agent Compatibility",
+    "2026-12-07",
     "2026-11-27 — Languages & Local Accents",
     "2026-11-23 — Agent Compatibility & Recordings",
     "2026-11-09 — Agent Skill & Calling Upgrades",
